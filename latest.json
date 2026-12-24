@@ -1,12 +1,12 @@
 {
   "id": "com.superbot.app",
-  "version": "0.0.3",
-  "notes": "SuperBot **0.0.3**（macOS Apple Silicon / arm64，内嵌本地引擎单包版）。\n\n自签代码签名证书签名（证书锚 designated requirement，跨版本升级保持系统权限稳定；未做 Apple 公证）。\n\n### 安装与使用\n- 下载并打开 `SuperBot-0.0.3-aarch64.dmg`，把 `SuperBot.app` 拖入 `Applications`。\n- **仅首次安装**需要：在「应用程序」右键 `SuperBot.app` 选 **打开** 并确认；或终端执行 `xattr -cr /Applications/SuperBot.app`。\n  之后通过应用内「检查更新」升级不会再弹「无法验证开发者」。\n- 后端已内嵌：首次启动自动离线安装本地引擎到 `~/.superdesk/runtime` 并注册开机自启，无需系统 Node/npm；升级自动热更新引擎并保留 `~/.superdesk/data` 与 `env.sh`。\n- 首次使用在「设置 → 代码/模型 → 主模型」填写 API Key，测试通过后保存即可派活。\n\n### 本次变更\n- feat: 应用内更新接入公开 Pages 签名更新源并发布 v0.0.3\n\n### 校验与自动更新\n- `SHA256SUMS.txt` 提供 DMG 与更新归档 SHA-256；`latest.json` 与更新 `tar.gz` 供应用内自动更新使用。\n",
+  "version": "0.0.4",
+  "notes": "SuperBot **0.0.4**（macOS Apple Silicon / arm64，内嵌本地引擎单包版）。\n\n自签代码签名证书签名（证书锚 designated requirement，跨版本升级保持系统权限稳定；未做 Apple 公证）。\n\n### 安装与使用\n- 下载并打开 `SuperBot-0.0.4-aarch64.dmg`，把 `SuperBot.app` 拖入 `Applications`。\n- **仅首次安装**需要：在「应用程序」右键 `SuperBot.app` 选 **打开** 并确认；或终端执行 `xattr -cr /Applications/SuperBot.app`。\n  之后通过应用内「检查更新」升级不会再弹「无法验证开发者」。\n- 后端已内嵌：首次启动自动离线安装本地引擎到 `~/.superdesk/runtime` 并注册开机自启，无需系统 Node/npm；升级自动热更新引擎并保留 `~/.superdesk/data` 与 `env.sh`。\n- 首次使用在「设置 → 代码/模型 → 主模型」填写 API Key，测试通过后保存即可派活。\n\n### 本次变更\n- SuperBot 0.0.4 内嵌本地引擎单包版\n\n### 校验与自动更新\n- `SHA256SUMS.txt` 提供 DMG 与更新归档 SHA-256；`latest.json` 与更新 `tar.gz` 供应用内自动更新使用。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://migoric.github.io/superbot-releases/SuperBot-0.0.3-macos-aarch64.tar.gz",
-      "sha256": "372b858bd22aec54b8d730ae34978a1129307c0a2f1e270eb7cda473e028cbfd",
-      "size": 62375579
+      "url": "https://migoric.github.io/superbot-releases/SuperBot-0.0.4-macos-aarch64.tar.gz",
+      "sha256": "f66a70436f56ed91eff6d4574eb3e93096e45131553487c8dcca0a4ddd6d441c",
+      "size": 62376006
     }
   }
 }
