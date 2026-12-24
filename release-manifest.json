@@ -1,0 +1,13 @@
+{
+  "version": "0.0.3",
+  "builtAt": "2026-12-24T10:06:38.087Z",
+  "bundledBackend": true,
+  "runtimeBuildId": "77dcc407b94bbc4f5ec3",
+  "signingMode": "self-signed",
+  "signingIdentity": "DB36EBB239F410B81C2877B40B60BF92867870BB",
+  "notarized": false,
+  "artifacts": {
+    "dmg": "f234fa995f5161ed56a44d10911c3dd91fed120cbfe6ae2fe081b32e3c07722c",
+    "updateArchive": "372b858bd22aec54b8d730ae34978a1129307c0a2f1e270eb7cda473e028cbfd"
+  }
+}

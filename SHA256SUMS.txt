@@ -1,0 +1,2 @@
+f234fa995f5161ed56a44d10911c3dd91fed120cbfe6ae2fe081b32e3c07722c  SuperBot-0.0.3-aarch64.dmg
+372b858bd22aec54b8d730ae34978a1129307c0a2f1e270eb7cda473e028cbfd  SuperBot-0.0.3-macos-aarch64.tar.gz
