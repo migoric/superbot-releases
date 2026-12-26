@@ -1,2 +1,2 @@
-f1b0d54c91a056312d90710a81d166ec2223c85e8094fde85de0f43aed5da3d5  SuperBot-0.0.11-aarch64.dmg
-e60a1d804906b99e5db439a1edf1e6546cb53bcb14b701b138d1bd4dca28a058  SuperBot-0.0.11-macos-aarch64.tar.gz
+202efd8d9be1fee462f1c6d48ceacf780533b06dca4d9bc558de75147bad6ed7  SuperBot-0.0.12-aarch64.dmg
+7a93635519687e0f5ca4d365c5c487f4d4c4ffcc4b60bd28d15a4f42ddae6365  SuperBot-0.0.12-macos-aarch64.tar.gz
