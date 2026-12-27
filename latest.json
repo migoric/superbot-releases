@@ -1,12 +1,12 @@
 {
   "id": "com.superbot.app",
-  "version": "0.0.13",
-  "notes": "SuperBot **0.0.13**（macOS Apple Silicon / arm64，内嵌本地引擎单包版）。\n\n自签代码签名证书签名（证书锚 designated requirement，跨版本升级保持系统权限稳定；未做 Apple 公证）。\n\n### 安装与使用\n- 下载并打开 `SuperBot-0.0.13-aarch64.dmg`，把 `SuperBot.app` 拖入 `Applications`。\n- **仅首次安装**需要：在「应用程序」右键 `SuperBot.app` 选 **打开** 并确认；或终端执行 `xattr -cr /Applications/SuperBot.app`。\n  之后通过应用内「检查更新」升级不会再弹「无法验证开发者」。\n- 后端已内嵌：首次启动自动离线安装本地引擎到 `~/.superdesk/runtime` 并注册开机自启，无需系统 Node/npm；升级自动热更新引擎并保留 `~/.superdesk/data` 与 `env.sh`。\n- 首次使用在「设置 → 代码/模型 → 主模型」填写 API Key，测试通过后保存即可派活。\n\n### 本次变更\n- feat(markdown): 简报式列表日期灰字与分类胶囊排版（自动识别粗体日期分类前缀并优雅降级）\n- fix(markdown): 正文阅读排版精修（列表条目独立分组间距、柔和正文墨色与粗体层次、品牌青链接与标题/引用/代码留白）\n- fix(now): 此刻整页统一等宽列消除左侧空隙，侧栏选中图标改用 ToggleIcon 确保品牌绿着色\n- fix(ui): 此刻页统一横向网格与侧栏 Tab 选中高亮零偏移修复（绕开原生垂直指示器定位偏差）\n- fix(hive): 专员页统一横向对齐网格与档案双栏断点（名册边距同轴、标题与卡片齐平、切换不横跳）\n- fix(desktop): 实机验收细节打磨（列表顶去遮挡、拓扑自量宽防溢出、切会话回顶部、工具名胶囊化）\n- feat(desktop): 五大主页面 v3.1 原生纸感重构、生命感微交互与插画及底层导航契约修复\n\n### 校验与自动更新\n- `SHA256SUMS.txt` 提供 DMG 与更新归档 SHA-256；`latest.json` 与更新 `tar.gz` 供应用内自动更新使用。\n",
+  "version": "0.0.14",
+  "notes": "SuperBot **0.0.14**（macOS Apple Silicon / arm64，内嵌本地引擎单包版）。\n\n自签代码签名证书签名（证书锚 designated requirement，跨版本升级保持系统权限稳定；未做 Apple 公证）。\n\n### 安装与使用\n- 下载并打开 `SuperBot-0.0.14-aarch64.dmg`，把 `SuperBot.app` 拖入 `Applications`。\n- **仅首次安装**需要：在「应用程序」右键 `SuperBot.app` 选 **打开** 并确认；或终端执行 `xattr -cr /Applications/SuperBot.app`。\n  之后通过应用内「检查更新」升级不会再弹「无法验证开发者」。\n- 后端已内嵌：首次启动自动离线安装本地引擎到 `~/.superdesk/runtime` 并注册开机自启，无需系统 Node/npm；升级自动热更新引擎并保留 `~/.superdesk/data` 与 `env.sh`。\n- 首次使用在「设置 → 代码/模型 → 主模型」填写 API Key，测试通过后保存即可派活。\n\n### 本次变更\n- refactor(client): 按领域分层重组 features/ 与 ui/ 目录，全量改写引用并收紧架构基线\n- feat(channels): 接入 Telegram Bot/个人账号双向通道与原生流式，收敛 channels 架构并落地 AGENTS.md 与 500 行门禁\n- feat(coding): 接入 DeepSeek Harness 本机引擎并启用官方品牌图标\n- feat(feishu): 接入飞书长连接通道与扫码一键创建，支持卡片审批与富文本结果推送\n- fix(security): 私有 HTTP API 防跨源/DNS rebinding，补齐跨空间事件隔离与验收修订复查诚实化\n- fix(review): 修复记忆保底越界与去重竞态、技能命名优先级、发邮件路由与信雅备料，修正并复测 RSI v2 实证\n- feat(client): 治理导航与手机记忆入口外露待确认角标并纳入慢刷新同步\n- feat(memory): 同专员避坑规矩保底召回并支持裸点踩结合验收证据提炼去重\n- feat(memory): 验收未通过子项精确接入 guardrail 提炼并强制待人确认后生效\n- refactor(skills): 手艺蒸馏改用结构化提交与纯 Markdown 兜底，去除塞原题名的假模板降级\n- fix(runtime): 结构化提交默认禁用 thinking 并支持 400 兼容回退、收紧引擎重试\n- test(rsi): 新增冻结留出集四臂配对实证执行器与离线自检\n- refactor(workers): 正交化四条专员通道工具菜单并统一双路由邮件口径\n\n### 校验与自动更新\n- `SHA256SUMS.txt` 提供 DMG 与更新归档 SHA-256；`latest.json` 与更新 `tar.gz` 供应用内自动更新使用。\n",
   "platforms": {
     "macos-aarch64": {
-      "url": "https://migoric.github.io/superbot-releases/SuperBot-0.0.13-macos-aarch64.tar.gz",
-      "sha256": "8a0fdc84934abd882349354e9aaa6794b34e2580dcf8b707f82194f55cd9b9b3",
-      "size": 67088504
+      "url": "https://migoric.github.io/superbot-releases/SuperBot-0.0.14-macos-aarch64.tar.gz",
+      "sha256": "98a6a0fad910a63f7ba529d9a10a66500e609a911c6eace25f0d8efc6b0b4a99",
+      "size": 73514542
     }
   }
 }
