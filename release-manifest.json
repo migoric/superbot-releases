@@ -1,13 +1,13 @@
 {
-  "version": "0.0.14",
-  "builtAt": "2026-12-27T15:25:28.287Z",
+  "version": "0.0.15",
+  "builtAt": "2027-01-01T14:40:42.665Z",
   "bundledBackend": true,
-  "runtimeBuildId": "68d105d2a96041bcb016",
+  "runtimeBuildId": "36bac952477b8d2979e3",
   "signingMode": "self-signed",
   "signingIdentity": "DB36EBB239F410B81C2877B40B60BF92867870BB",
   "notarized": false,
   "artifacts": {
-    "dmg": "985a11ac836a351000f099dd9762f758a92a91b3f7595465ec94532fdaa4874e",
-    "updateArchive": "98a6a0fad910a63f7ba529d9a10a66500e609a911c6eace25f0d8efc6b0b4a99"
+    "dmg": "c605e8bde3af520d1127c11bf92feaa88d3d916226defe1a05f9d762024491de",
+    "updateArchive": "be6259e633ee501c8590f206f5c3aa05d6b17f094c05244a6235ca8a49f2f972"
   }
 }
